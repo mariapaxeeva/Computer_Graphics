@@ -1,0 +1,9 @@
+D:/maria/QT/KG1/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/KG1.dir
+D:/maria/QT/KG1/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/maria/QT/KG1/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/maria/QT/KG1/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+D:/maria/QT/KG1/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/install.dir
+D:/maria/QT/KG1/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+D:/maria/QT/KG1/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+D:/maria/QT/KG1/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/KG1_autogen_timestamp_deps.dir
+D:/maria/QT/KG1/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/KG1_autogen.dir
