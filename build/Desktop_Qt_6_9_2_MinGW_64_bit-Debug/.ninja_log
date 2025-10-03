@@ -1,0 +1,23 @@
+# ninja log v6
+156	5573	7811414888327308	CMakeFiles/KG_2.dir/kg2.cpp.obj	5ede979440823bae
+826	4449	7811380564143032	CMakeFiles/KG_2.dir/KG_2_autogen/mocs_compilation.cpp.obj	479f740978138008
+14	155	7811414886913113	D:/maria/QT/KG_2/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/KG_2_autogen/mocs_compilation.cpp	ba290301ba9b3aaa
+5573	6447	7811414942498312	KG_2.exe	5e4d8b9ac23f7af7
+832	4183	7811380564181960	CMakeFiles/KG_2.dir/main.cpp.obj	541486c55181d5af
+14	155	7811414886913113	D:/maria/QT/KG_2/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/KG_2_autogen/timestamp	ba290301ba9b3aaa
+14	155	7811414886913113	KG_2_autogen/mocs_compilation.cpp	ba290301ba9b3aaa
+14	155	7811414886913113	KG_2_autogen/timestamp	ba290301ba9b3aaa
+61	249	7811439835981710	KG_2_autogen/timestamp	ba290301ba9b3aaa
+61	249	7811439835981710	KG_2_autogen/mocs_compilation.cpp	ba290301ba9b3aaa
+61	249	7811439835981710	D:/maria/QT/KG_2/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/KG_2_autogen/timestamp	ba290301ba9b3aaa
+61	249	7811439835981710	D:/maria/QT/KG_2/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/KG_2_autogen/mocs_compilation.cpp	ba290301ba9b3aaa
+250	5906	7811439837881536	CMakeFiles/KG_2.dir/kg2.cpp.obj	5ede979440823bae
+5906	6748	7811439894516552	KG_2.exe	5e4d8b9ac23f7af7
+102	999	7811600591772916	KG_2_autogen/timestamp	ba290301ba9b3aaa
+102	999	7811600591772916	KG_2_autogen/mocs_compilation.cpp	ba290301ba9b3aaa
+102	999	7811600591772916	D:/maria/QT/KG_2/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/KG_2_autogen/timestamp	ba290301ba9b3aaa
+102	999	7811600591772916	D:/maria/QT/KG_2/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/KG_2_autogen/mocs_compilation.cpp	ba290301ba9b3aaa
+1005	4447	7811600592828224	CMakeFiles/KG_2.dir/main.cpp.obj	541486c55181d5af
+1000	4460	7811600592828224	CMakeFiles/KG_2.dir/KG_2_autogen/mocs_compilation.cpp.obj	479f740978138008
+1010	6450	7811600592828224	CMakeFiles/KG_2.dir/kg2.cpp.obj	5ede979440823bae
+6450	8011	7811600647268413	KG_2.exe	5e4d8b9ac23f7af7
