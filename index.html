@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР5_ПИ21_Паксеева</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="panel controls">
+        <h3>Параметры</h3>
+        
+        <div class="button-group-head">
+            <input type="file" id="imageInput" accept="image/*">
+            <button id="resetBtn" class="button">Сброс</button>
+        </div>
+        
+        <div class="section-divider"></div>
+        
+        <div class="slider-container">
+            <label for="brightnessSlider">Яркость: <span id="brightnessValue">0</span></label>
+            <input type="range" id="brightnessSlider" min="-255" max="255" value="0">
+        </div>
+        
+        <div class="slider-container">
+            <label for="contrastSlider">Контрастность: <span id="contrastValue">1.0</span></label>
+            <input type="range" id="contrastSlider" min="0" max="200" value="100" step="1">
+        </div>
+        
+        <div class="button-group">
+            <button id="grayscaleBtn" class="button">Оттенки серого</button>
+            <button id="negativeBtn" class="button">Негатив</button>
+            <button id="equalizeBtn" class="button">Автоулучшение</button>
+        </div>
+        
+        <div class="section-divider"></div>
+
+        <div class="slider-container">
+            <label for="binarizationSlider">Порог бинаризации: <span id="binarizationValue">128</span></label>
+            <input type="range" id="binarizationSlider" min="0" max="255" value="128">
+            <select id="binMethod" class="method-select">
+                <option value="classic">Классическая (по яркости)</option>
+                <option value="bitwise">Побитовая (по каналам)</option>
+            </select>
+            <button id="binarizeBtn" class="button">Бинаризация</button>
+        </div>
+        
+        <div class="section-divider"></div>
+        
+        <div class="slider-container">
+            <label for="curvePoints">Точек на кривой: <span id="curvePointsValue">5</span></label>
+            <input type="range" id="curvePoints" min="2" max="10" value="5">
+        </div>
+        
+        <div class="histogram-controls">
+            <button id="smoothCurveBtn" class="button">Сгладить кривую</button>
+        </div>
+        
+        <div class="section-divider"></div>
+        
+        <div class="selection-info">
+            <p>Выделение: <span id="selectionInfo">нет</span></p>
+        </div>
+    </div>
+    
+    <div class="panel preview">
+        <h4>Изображение</h4>
+        <canvas id="imageCanvas"></canvas>
+        
+        <h4>Гистограмма яркости</h4>
+        <div class="histogram-container">
+            <canvas id="histogramCanvas"></canvas>
+            <div id="controlPoints"></div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
