@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР6_ПИ21_Паксеева - Фильтрация изображений</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+ 
+    <div class="container">
+        <div class="panel controls">
+            <h3>Параметры</h3>
+            
+            <div class="button-group-head">
+                <input type="file" id="imageUpload" accept="image/*">
+                <button id="undoBtn" class="button">
+                    <i class="fas fa-undo"></i>
+                </button>
+                <button id="resetBtn" class="button">Сброс</button>
+            </div>
+            
+            <div class="section-divider"></div>
+            
+            <div class="slider-container">
+                <label for="apertureSize">Размер апертуры: <span id="apertureValue">3x3</span></label>
+                <input type="range" id="apertureSize" min="3" max="15" step="2" value="3">
+            </div>
+            
+            <div class="slider-container">
+                <label for="sigma">Сигма (для Гаусса): <span id="sigmaValue">1.0</span></label>
+                <input type="range" id="sigma" min="0.1" max="10" step="0.1" value="1.0">
+            </div>
+
+            <div class="slider-container">
+                <label for="sharpenK">Параметр k (для резкости): <span id="sharpenKValue">2</span></label>
+                <input type="range" id="sharpenK" min="0.5" max="5" step="0.5" value="2">
+            </div>
+            
+            <div class="section-divider"></div>
+            
+            <div class="button-group">
+                <button id="addNoiseBtn" class="button">Добавить шум</button>
+                <select id="noiseType" class="method-select">
+                    <option value="points">Точки</option>
+                    <option value="lines">Линии</option>
+                    <option value="circles">Окружности</option>
+                </select>
+            </div>
+            
+            <div class="section-divider"></div>
+            
+            <div class="button-group">
+                <button id="applyFilterBtn" class="button">Применить фильтр</button>
+                <select id="filterType" class="method-select">
+                    <option value="uniform">Равномерный</option>
+                    <option value="gaussian">Гаусса</option>
+                    <option value="median">Медианный</option>
+                    <option value="sharpen">Повышение резкости</option>
+                    <option value="watercolor">Акварелизация</option>
+                    <option value="waves">Волны</option>
+                    <option value="sphere">Шар</option>
+                </select>
+            </div>
+            
+            <div class="section-divider"></div>
+        </div>
+        
+        <div class="panel preview">
+            <div class="canvas-container">
+                <div class="canvas-item">
+                    <h4>Обработанное изображение</h4>
+                    <canvas id="resultCanvas"></canvas>
+                </div>
+                <div class="canvas-item">
+                    <h4>Оригинал</h4>
+                    <canvas id="originalCanvas"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
