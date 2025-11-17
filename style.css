@@ -1,0 +1,134 @@
+:root {
+    --primary-color: rgba(90, 225, 255, 0.195);
+    --accent-color: rgb(255, 106, 0);
+    --button-color: #8d8d8d;
+    --button-hover: #bfbfbf;
+    --text-color: #666;
+    --border-color: #323232;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: #f5f5f5;
+}
+
+h1, h3, h4 {
+    color: #333;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.top-panel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.panel {
+    background-color: var(--primary-color);
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.controls {
+    min-width: 300px;
+}
+
+.analysis-section {
+    flex: 1;
+    min-width: 300px;
+}
+
+.preview {
+    width: 100%;
+}
+
+canvas {
+    max-width: 100%;
+    border: 1px solid #ddd;
+    background-color: white;
+}
+
+.button-group-head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 130px;
+    margin-bottom: 15px;
+}
+
+.button {
+    padding: 8px 15px;
+    background-color: var(--button-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: var(--button-hover);
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+.slider-container {
+    margin-bottom: 8px;
+}
+
+.slider-container label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.canvas-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.canvas-item {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.canvas-item h4 {
+    margin-bottom: 5px;
+}
+
+.analysis-metrics {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.metric {
+    text-align: center;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    min-width: 120px;
+}
+
+.metric-value {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: var(--accent-color);
+}
+
+.metric-label {
+    font-size: 0.9em;
+    color: var(--text-color);
+}

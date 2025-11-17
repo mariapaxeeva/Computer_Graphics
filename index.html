@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР7_ПИ21_Паксеева_Масштабирование_изображений</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top-panel">
+            <div class="panel controls">                
+                <div class="button-group-head">
+                    <input type="file" id="imageUpload" accept="image/*">
+                    <button id="resetBtn" class="button">Сброс</button>
+                </div>                
+                <div class="slider-container">
+                    <label for="scaleFactor">Коэффициент масштабирования: <span id="scaleValue">1.0</span></label>
+                    <input type="range" id="scaleCoef" min="0.1" max="6" step="0.1" value="1.0">
+                </div>
+            </div>
+            
+            <div class="panel analysis-section">
+                <div class="analysis-metrics">
+                    <div class="metric">
+                        <div class="metric-value" id="nearestTime">-</div>
+                        <div class="metric-label">Время (ближ. сосед)</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value" id="bilinearTime">-</div>
+                        <div class="metric-label">Время (билинейная)</div>
+                    </div>
+                    <div class="metric">
+                    <div class="metric-value" id="originalSize">-</div>
+                        <div class="metric-label">Исходный размер</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value" id="scaledSize">-</div>
+                        <div class="metric-label">Новый размер</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="panel preview">
+            <div class="canvas-container">
+                <div class="canvas-item">
+                    <h4>Оригинал</h4>
+                    <canvas id="originalCanvas"></canvas>
+                </div>
+                <div class="canvas-item">
+                    <h4>Ближайший сосед</h4>
+                    <canvas id="nearestCanvas"></canvas>
+                </div>
+                <div class="canvas-item">
+                    <h4>Билинейная</h4>
+                    <canvas id="bilinearCanvas"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
